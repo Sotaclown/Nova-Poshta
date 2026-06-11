@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# IDE
+.vs/
+.idea/
+*.suo
+*.user
+
+# Build output
+bin/
+obj/
+
+# Local configuration and secrets
+.env
+*.local
+
+# Local SQLite/runtime files
+*.db
+*.db-*
+*.db.*
